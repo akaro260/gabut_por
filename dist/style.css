@@ -1,0 +1,45 @@
+   body {
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar {
+      transition: 0.4s;
+    }
+    .navbar.scrolled {
+      background-color: #0a0f1a !important;
+      box-shadow: 0 4px 20px rgba(0,0,0,.3);
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(135deg, #0a0f1a, #101b3a);
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    /* Card Hover */
+    .hover-card {
+      transition: 0.3s;
+    }
+    .hover-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0,0,0,.3);
+    }
+
+    /* Section */
+    section {
+      padding: 80px 0;
+    }
+
+
+   /* PAKSA BORDER WARNA */
+    .form-control.is-invalid {
+      border: 2px solid #dc3545 !important;
+    }
+
+    .form-control.is-valid {
+      border: 2px solid #198754 !important;
+    }
